@@ -1,5 +1,12 @@
 # The Printer's Defence
 
+![Competition](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25.svg)
+![Rank](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/rsronihasan5/u-gentle-badger-68-the-printer-s-defence-f464cb25-entry/rank.svg)
+![Reward](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/rsronihasan5/u-gentle-badger-68-the-printer-s-defence-f464cb25-entry/reward.svg)
+
+Entry for the make.fun competition
+[The Printer's Defence](https://make.fun/c/u-gentle-badger-68-the-printer-s-defence-f464cb25).
+
 A make.fun program/v1 entry. `main.py` (Python standard library only, no
 network) writes one line — the office printer's own first-person excuse,
 spoken right after it jammed five minutes before the big deadline — to
